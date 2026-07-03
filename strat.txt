@@ -1,0 +1,8 @@
+python -m venv langchain_basic
+
+langchain_basic/scripts/activate
+
+
+pip install -r requirements.txt
+
+pip install jupyter ipykernel
