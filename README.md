@@ -18,8 +18,7 @@ Learn the core building blocks: connect to an AI, build chains, stream responses
 ## Setup
 
 ```bash
-cd langchain_learn
-langchain_demo\Scripts\activate
+langchain\Scripts\activate
 pip install -r requirements.txt
 ```
 
