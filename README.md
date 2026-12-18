@@ -18,6 +18,7 @@ Learn the core building blocks: connect to an AI, build chains, stream responses
 ## Setup
 
 ```bash
+python -m venv langchain
 langchain\Scripts\activate
 pip install -r requirements.txt
 ```
