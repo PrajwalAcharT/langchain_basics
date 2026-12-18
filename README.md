@@ -21,6 +21,7 @@ Learn the core building blocks: connect to an AI, build chains, stream responses
 python -m venv langchain
 langchain\Scripts\activate
 pip install -r requirements.txt
+pip install jupyter ipykernel
 ```
 
 Create a `.env` file:
